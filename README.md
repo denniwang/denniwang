@@ -3,8 +3,8 @@ I'm a 3rd year CS + Business student at Northeastern University from Irvine, CA.
 
 ## 🚀 What I'm Up To
 - 🌟 Working on indigenous language preservation at **DAILP**
-- 🌐 Leading Developer Experience at **Sandbox** - Making onboarding a breeze for new developers
 - 🏗️ Building **GraduateNU** - Helping students plan their academic journey with flexible degree audits
+- 🦀 Learning Rust
 - 🎾🥒 Playing tennis and pickleball.
 ## 💻 Tech Stack
 ### Frontend
