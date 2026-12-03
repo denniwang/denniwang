@@ -1,57 +1,30 @@
-<div align="center">
+My name is Dennis Wang. I enjoy programming and am very eager to learn.
 
-# 👋 Hi, I'm Dennis Wang
 
-**CS + Business @ Northeastern University** · Irvine, CA
+I've had the honor to work with:
+- IBM as a co-op on the Concert 4 Z team on security automations and CI/CD pipelines.
+- Sonos as a summer intern on their mobile app.
+- The Digital Archive of Indigenous Language Persistence on a web tool to learn and record Cherokee.
+- SandboxNU to build a degree audit portal for undergrads.
 
-[![Profile Views](https://komarev.com/ghpvc/?username=denniwang&color=blue&style=flat-square)](https://github.com/denniwang)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/denniswang812)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:denniswang812@gmail.com)
 
-</div>
 
----
+Technical subjects I am interested in:
+- Embedded programming
+- Machine Learning
+- LLM architecture
+- Posttraining
+- Compilers
+- Cryptography
 
-## 🚀 What I'm Up To
-
-- 🌟 Preserving indigenous languages at **[DAILP](https://github.com/NEU-CS-7580/dailp-editing)** — building tools for digital archival and linguistic research
-- 🏗️ Building **[GraduateNU](https://github.com/sandboxnu/graduatenu)** — flexible degree audit tool helping Northeastern students plan their academic journey
-- 🦀 Learning **Rust**
-- 🎾🥒 Playing tennis and pickleball in my free time
-
----
-
-## 💻 Tech Stack
-
-### Frontend
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,materialui)](https://skillicons.dev)
-
-### Backend
-[![Backend](https://skillicons.dev/icons?i=py,java,nodejs,nestjs,express,flask,mongodb,postgres,supabase,prisma)](https://skillicons.dev)
-
-### Tools
-[![Tools](https://skillicons.dev/icons?i=git,docker,aws,vercel,postman,vim,rust)](https://skillicons.dev)
 
 ---
 
-## 📊 GitHub Stats
+I like to [read](https://www.goodreads.com/user/show/147916488-dennis-wang), lets connect over books! Some I've been reading
+- The Name of the Wind series
+- Hyperion Cantos
+- The Wheel of Time series
+- Haruki Murakami
 
-<div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=denniwang&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=denniwang&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 📫 Let's Connect!
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/denniswang812)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:denniswang812@gmail.com)
-
-**Available for Summer/Fall 2026 Opportunities!**
-
-</div>
+Check out [my website](https://denniwang.github.io/denniswang-3/) to read some of my thoughts.
