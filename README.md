@@ -27,4 +27,4 @@ I like to [read](https://www.goodreads.com/user/show/147916488-dennis-wang), let
 - Haruki Murakami
 
 
-Check out [my website](https://denniwang.github.io/denniswang-3/) to read some of my thoughts.
+Check out [my website](https://denniwang.live) to read some of my thoughts.
